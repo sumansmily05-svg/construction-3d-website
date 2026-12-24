@@ -1,0 +1,287 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Suman Construction — Chennai</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:75px}body{margin:0;background:#f8f4eb;color:#23211e;font:16px Arial,sans-serif}a,button{color:inherit;text-decoration:none;cursor:pointer}button,input,textarea{font:inherit}button{border:none;background:none}header,nav,.brand,.cta,.rail,footer,.hint,.row{display:flex;align-items:center;justify-content:space-between}header{position:absolute;top:0;width:100%;padding:26px 4%;z-index:4}.brand{font-size:21px;font-weight:bold;letter-spacing:1px;gap:10px}.brand small{display:block;font-size:9px;letter-spacing:1.1px}nav,.cta{background:#242320;color:white;border-radius:40px;padding:6px;font-size:13px}nav{position:fixed;top:26px;left:50%;transform:translateX(-50%);z-index:10;box-shadow:0 3px 15px #0001;border:1px solid #ffffff24}nav a{padding:12px 19px;border-radius:40px;white-space:nowrap}nav a:hover,nav .active{background:#faf6ed;color:#222}.cta{padding:14px 21px;gap:20px;width:max-content}.cta:hover{background:#ae4a21}.cta b{font-size:17px}
+#home{height:440svh}.scene{height:100svh;position:sticky;top:0;overflow:hidden;background:linear-gradient(110deg,#f9f6ef,#f2ede3)}#sun{position:absolute;inset:0;background:radial-gradient(circle at 30% 54%,#ffd494,#fff1dd 64%);opacity:0}
+#art{position:absolute;width:min(54vw,78svh);aspect-ratio:1;left:69%;top:50%;transform:translate(-50%,-50%);mix-blend-mode:multiply;mask-image:linear-gradient(90deg,transparent,#000 10% 89%,transparent)}#art i{position:absolute;inset:0;background-image:url(images/img1.jpg);background-size:200% 200%;mask-image:linear-gradient(transparent var(--a,-15%),black var(--b,0%))}#art i:nth-child(2){background-position:100% 0}#art i:nth-child(3){background-position:0 100%}#art i:last-child{background-position:100% 100%}
+.copy{position:absolute;top:48%;left:6%;transform:translateY(-50%)}#end{left:60%;opacity:0}h1,h2,h3{font-weight:400;letter-spacing:-.063em;margin:0;line-height:1.01}h1{font-size:5.85vw}em{font:italic 1.03em Georgia;letter-spacing:-.065em;color:#ad4924}.tag,.hint,.rail,small{font:11px monospace;letter-spacing:1.4px;text-transform:uppercase}.tag{display:flex;align-items:center;gap:12px;margin-bottom:26px}.tag:before{content:"";width:32px;height:1px;background:#bc5226}.hint{position:absolute;left:6%;bottom:5%;gap:14px}.hint span{border:1px solid #ada799;padding:12px 9px;border-radius:30px;font:18px Arial;animation:bob 2s infinite}@keyframes bob{50%{transform:translateY(5px)}}.rail{position:absolute;right:6%;bottom:5%;width:48%;gap:6px}.rail button{flex:1;text-align:left;padding:12px 0;border-top:1px solid #beb7ab;color:#776e62;text-transform:uppercase;letter-spacing:.6px}.rail button.on{color:#ab441c;border-top:2px solid}.rail button:hover{color:#222}
+section,footer{padding:8vw 7%}.dark{background:#1c1c19;color:#faf5eb}.dark em{color:#eba279}h2{font-size:clamp(43px,5.3vw,95px)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:6vw;margin-top:5vw}.photo{aspect-ratio: .88;background:url(images/img2.jpg) left center/200% 100%;margin-bottom:25px}.second{margin-top:7vw}.second .photo{background-position:right}h3{font-size:clamp(28px,3vw,55px);margin:15px 0}p{line-height:1.6;opacity:.77;max-width:46ch}details{border-top:1px solid #8887;padding:24px 0}summary{cursor:pointer;list-style:none;font-size:clamp(20px,2vw,38px);letter-spacing:-.04em}summary:after{content:'+';float:right}details[open] summary:after{content:'−'}#estimate{background:#ebdfcf}.grid.split{margin:0}input,textarea{display:block;width:100%;border:none;border-bottom:1px solid #8888;background:transparent;color:inherit;font-size:20px;padding:14px 0;margin:0 0 25px;border-radius:0}output{display:block;margin:26px 0;color:#9e421e;font-size:clamp(32px,4vw,72px);letter-spacing:-.05em}.dark .cta{background:#f6efe3;color:#222}footer{padding-block:32px;font-size:14px}#menu{display:none}
+@media(max-width:800px){header{padding:17px 5%}header .cta{display:none}#menu{display:block;position:fixed;right:5%;top:17px;z-index:12;background:#222;color:white;padding:12px 17px;border-radius:24px;font-size:13px}nav{display:none;top:66px;right:5%;left:auto;transform:none;border-radius:19px}nav.open{display:grid}.brand{font-size:17px}.copy,#end{left:7%;top:15%;transform:none}.tag{margin-bottom:13px;font-size:10px}h1{font-size:min(10vw,6svh)}#art{width:min(96vw,53svh);top:61%;left:50%}.hint{bottom:10%;font-size:9px;left:50%;transform:translateX(-50%);white-space:nowrap}.hint span{border:0;padding:0}.rail{width:90%;right:5%;bottom:2%;font-size:9px}.rail button{text-align:center;letter-spacing:0}.grid{grid-template-columns:1fr;gap:35px}section{padding:75px 7%}.photo{margin-top:30px}.second{margin:0}footer{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hint span{animation:none}}
+#art{mask-image:linear-gradient(90deg,transparent,#000 10% 89%,transparent),linear-gradient(transparent,#000 12% 88%,transparent);mask-composite:intersect}
+#projects{scroll-margin-top:-75px;position:relative;isolation:isolate;height:max(100svh,550px);overflow:hidden;padding:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-left:6vw}
+#projects .tag{color:#f2b18b}
+.stage{position:absolute;left:39%;width:min(43vw,61svh);top:50%;transform:translateY(-50%);aspect-ratio:.94;perspective:1500px;touch-action:pan-y;user-select:none}
+.deck,.tile{position:absolute;inset:0}
+.tile{border-radius:22px;overflow:hidden;background:#342e28;box-shadow:0 24px 44px #0004;transition:transform .78s cubic-bezier(.22,.74,.21,1),filter .68s,opacity .65s;opacity:0;transform:translateX(203%) scale(.68) rotateY(-28deg) rotate(9deg);filter:blur(13px)}
+.tile:after{content:"";position:absolute;inset:0;border:1px solid #ffffff50;border-radius:inherit;background:linear-gradient(125deg,#fff2,transparent 24%)}
+.tile.current{transform:none;opacity:1;filter:none}
+.tile.next{transform:translateX(107%) scale(.84) rotateY(-12deg) rotate(3deg);opacity:.73;filter:blur(6px)}
+.tile.past{transform:translateX(-116%) scale(.74) rotateY(22deg) rotate(-9deg)}
+#projects .photo{margin:0;height:100%;aspect-ratio:auto}
+.tile:nth-child(2) .photo{background-position:right}
+.tile:nth-child(n+3) .photo{background-image:url(images/img3.jpg);background-position:var(--pos);background-size:201% 201%}
+#peek,.turn button{border:1px solid #fff5;background:#ffffff12;backdrop-filter:blur(16px);border-radius:99px;height:48px;padding:0 17px}
+#peek{position:absolute;left:121%;top:49%;white-space:nowrap;background:#18181366;font-size:13px}
+.turn{display:flex;gap:18px;align-items:center;font:13px monospace;margin-top:24px}
+.turn button{width:48px;padding:0;font-size:21px}
+.turn button:hover,#peek:hover{background:#f7e5cc;color:#222}
+.info{width:29vw}.info h2{font-size:clamp(35px,4.3vw,84px);margin:18px 0}.info small{color:#d1c4af}
+@media(max-width:800px){
+#projects{height:auto;min-height:100svh;padding:84px 6vw 40px}
+.stage{position:relative;left:0;transform:none;width:min(68vw,43svh);margin:12px 0 28px}
+#peek{left:118%;height:38px;padding:0 10px}
+.info{width:88vw;min-height:162px}.info h2{margin:10px 0;font-size:8vw}.info p{font-size:14px;margin:0}.turn{margin-top:12px}}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}}
+.tile:nth-child(n+3) .photo{width:160%;margin-left:-30%}
+.tile:nth-child(3) .photo{margin-left:-20%}
+#peek{left:116%}
+.info,.turn,#projects .tag{position:relative}
+@media(min-width:801px){.stage{width:min(41vw,67svh)}}
+
+#projects{scroll-margin-top:0}
+#projects .info{display:grid;grid-template-columns:100%;align-items:start}
+.info small{grid-area:1/1}.info h2{grid-area:2/1}.info p{grid-area:3/1;margin-block:0}
+.turn span{min-width:7ch}
+@media(max-width:800px){#projects .stage{top:auto}}
+.scene,section,footer,.journal{isolation:isolate}
+section,footer,.journal{position:relative}
+#services details[open] summary{color:#aa421e}
+#estimate{background:#124945;color:#fff7e8}
+#estimate em,#estimate output{color:#ffbf80}
+#estimate .cta{background:#ffbf80;color:#173532}
+#estimate input{border-color:#ffffff66}
+#estimate .grid>div:last-child,#brief{background:#fff9ec;color:#242725;border-radius:22px;padding:clamp(20px,3vw,56px);min-width:0}
+#estimate input{border-color:#92775e77}
+#estimate output{color:#ad4826;overflow-wrap:anywhere}
+#contact{background:linear-gradient(120deg,#83341f,#bf502f 65%,#de773a)}
+#contact em{color:#ffda99}
+#contact .tag:before,#estimate .tag:before{background:#ffcf90}
+#brief .cta{background:#153f3e;color:white}
+.journal{padding:6vw 7%;background:#f7e9d6}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw;margin-top:3vw}
+.shots figure{margin:0;overflow:hidden;border-radius:18px;position:relative;aspect-ratio: .78;background:#653a24}
+.shots figure>img{position:absolute;top:0;width:306%;max-width:none;height:100%;object-fit:cover;display:block;transition:transform .65s}
+.shots figure:first-child img{left:-1%}
+.shots figure:nth-child(2) img{left:-103%}
+.shots figure:last-child img{left:-205%}
+.shots figure:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,#180e08cc);pointer-events:none}
+.shots figcaption{z-index:1}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.shots figure:hover img{transform:scale(1.02)}}
+.shots figcaption{position:absolute;bottom:7%;left:7%;color:white;font-size:clamp(16px,2vw,36px)}
+footer{display:block;height:215svh;padding:0;background:linear-gradient(#faecda,#ffd8a3)}
+.finish{position:sticky;top:0;height:100svh;padding:10svh 7% 3svh;display:flex;flex-direction:column;justify-content:center}
+.finish svg{display:block;width:min(100%,810px);height:60svh;margin:auto}
+.finish .row{border-top:1px solid #75321455;padding:22px 0;gap:14px}
+.finish a{font-weight:bold;white-space:nowrap}
+#stroke{height:4px;background:#a33e20;transform-origin:left}
+@media(max-width:800px){.journal{padding-block:60px}.shots{grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}.shots figure:last-child{grid-column:span 2;aspect-ratio:1.6}.finish svg{height:auto}.finish{height:82svh;top:18svh}.finish .row{font-size:12px}}
+@media(prefers-reduced-motion:reduce){footer{height:auto}.finish{position:relative;top:auto;height:auto}.shots figure img{transition:none}}
+
+.scene,#sun,#projects,#services,#estimate,.journal,#contact,footer{
+ --joint:rgba(158,60,29,.03);
+ --course:38px;--brick:104px;--half:52px;
+ --base:linear-gradient(transparent,transparent);
+ background-image:
+ linear-gradient(to bottom,var(--joint) 1px,transparent 1px),
+ conic-gradient(at 1px 50%,transparent 75%,var(--joint) 0),
+ conic-gradient(at 1px 50%,transparent 75%,var(--joint) 0),
+ var(--base);
+ background-size:100% var(--course),var(--brick) calc(2 * var(--course)),var(--brick) calc(2 * var(--course)),100% 100%;
+ background-position:0 0,0 0,var(--half) var(--course),0 0;
+ background-repeat:repeat,repeat,repeat,no-repeat
+}
+.scene{--base:linear-gradient(110deg,#f9f6ef,#f2ede3)}
+#sun{--base:radial-gradient(circle at 30% 54%,#ffd494,#fff1dd 64%)}
+#projects{--joint:rgba(255,184,134,.03)}
+#estimate{--joint:rgba(255,230,190,.03)}
+#contact{--joint:rgba(255,235,196,.03);--base:linear-gradient(120deg,#83341f,#bf502f 65%,#de773a)}
+footer{--base:linear-gradient(#faecda,#ffd8a3)}
+@media(max-width:650px){.scene,#sun,#projects,#services,#estimate,.journal,#contact,footer{--brick:76px;--half:38px;--course:29px}}
+html.wallPlaying,html.wallPlaying body{overflow:hidden}
+#wallIntro{position:fixed;inset:0;overflow:hidden;z-index:9999;touch-action:none}
+#wallIntro>div{position:absolute;background:#dfbca0;pointer-events:none}
+#wallIntro>div:before{content:"";position:absolute;inset:2px;border-radius:4px;background:linear-gradient(165deg,#ffffff18,transparent 54%,#37150428),repeating-linear-gradient(177deg,transparent 0 4px,#5b21080a 5px 6px),var(--clay);box-shadow:inset 0 2px 1px #ffd29a55,inset 0 -4px 3px #54170655,0 1px 2px #56210c88}
+#skipWall{position:absolute;bottom:6%;right:5%;background:#251c17ed;color:white;padding:13px 22px;border-radius:40px;z-index:2;font-size:14px}
+</style>
+<div id="wallIntro" hidden><button type="button" id="skipWall">Skip intro ↗</button></div>
+<script>
+(()=>{
+const wall=document.getElementById('wallIntro'),root=document.documentElement
+function endWall(){wall.remove();root.classList.remove('wallPlaying');document.removeEventListener('keydown',key)}
+function key(e){if(e.key==='Escape'||e.key==='Tab')endWall()}
+if(location.hash||matchMedia('(prefers-reduced-motion: reduce)').matches||!wall.animate){endWall();return}
+setTimeout(endWall,3500)
+try{
+const W=innerWidth,H=innerHeight,cols=Math.max(5,Math.min(15,Math.ceil(W/142))),w=W/cols,rows=Math.min(21,Math.ceil(H/(w*.43))),h=H/rows
+const tones=['#bb502e','#ab4326','#c15a34','#b64929','#a94024','#c0522c']
+wall.hidden=false
+root.classList.add('wallPlaying')
+document.getElementById('skipWall').onclick=endWall
+document.addEventListener('keydown',key)
+for(let r=0;r<rows;r++)for(let c=0;c<cols+r%2;c++){
+ const x=(c-(r%2)*.5)*w,y=r*h,dx=(x+w/2)/W-.5,dy=(y+h/2)/H-.5
+ const brick=document.createElement('div')
+ brick.style.cssText='left:'+x+'px;top:'+y+'px;width:'+(w+1)+'px;height:'+(h+1)+'px;--clay:'+tones[Math.floor(Math.random()*tones.length)]
+ wall.appendChild(brick)
+ const lag=380+Math.min(1,Math.hypot(dx*1.8,dy*1.25))*3070+Math.random()*175
+ const drop=H-y+w+h+40,turn=(Math.random()-.5)*126
+ brick.animate([{transform:'translate(0,0) rotate(0deg)'},{transform:'translate('+((Math.random()-.5)*w)+'px,'+drop+'px) rotate('+turn+'deg)'}],{delay:lag*3500/4850,duration:(450+560*Math.sqrt((H-y)/H))*3500/4850,easing:'cubic-bezier(.42,0,.82,.55)',fill:'forwards'})
+}
+}catch(e){endWall()}
+})()
+</script>
+<header><a href="#home" class=brand><svg width="40" height="43" viewBox="0 0 40 43" fill="#ae4923"><path d="M1 41V13L20 2v39h-6V12l-7 4v25zm22 0V2l16 10v29h-6V16l-4-3v28z"/></svg><div>SUMAN<small>Construction</small></div></a><a href="#contact" class=cta>Start a project <b>↗</b></a></header>
+<button id=menu aria-expanded=false>Menu ☰</button><nav><a href="#home" class=active>Home</a><a href="#projects">Projects</a><a href="#services">Services</a><a href="#estimate">Estimate</a><a href="#contact">Enquire ↗</a></nav>
+<main id=home><div class=scene><div id=sun></div><div id=art role=img aria-label="Chennai villa from exposed steel and concrete to a warmly lit home"><i></i><i></i><i></i><i></i></div>
+<div class=copy id=start><div class=tag>Chennai · Tamil Nadu</div><h1>From the<br>first <em>column.</em></h1></div><div class=copy id=end><div class=tag>Suman Construction</div><h1>To the first<br><em>light at home.</em></h1></div>
+<a class=hint href="#projects"><span>↓</span> Scroll to build</a><div class=rail><button class=on>01 Frame</button><button>02 Walls</button><button>03 Finish</button><button>04 Lights</button></div></div></main>
+<section id="projects" class="dark" aria-label="Concept projects" tabindex="0">
+<div class="tag">Chennai / Concept projects</div>
+<div class="stage"><div class="deck"></div><button id="peek" aria-label="Next project">Next ↗</button></div>
+<div class="info" aria-live="polite"><small></small><h2></h2><p></p></div>
+<div class="turn"><button aria-label="Previous project">←</button><span></span><button aria-label="Next project">→</button></div>
+</section>
+
+<section id=services><div class="grid split"><div><div class=tag>Services & process</div><h2>Building your<br><em>home.</em></h2></div><div>
+<details open><summary>01　Planning & design</summary><p>We start with your plot, budget and family routines. We map daylight, parking and room layouts before preparing drawings and a scope of work.</p></details>
+<details><summary>02　Civil construction</summary><p>From foundations and reinforced concrete to brickwork, we coordinate the structure, openings and routes for plumbing and wiring.</p></details>
+<details><summary>03　Interiors & finishes</summary><p>Choose flooring, window frames, cabinetry and lighting together. We coordinate installation, painting and final detailing.</p></details>
+<details><summary>04　Inspection & handover</summary><p>Walk through each room with us, check fixtures and finishes, and agree on corrections before collecting your keys.</p></details></div></div></section>
+<section id=estimate><div class="grid split"><div><div class=tag>Cost calculator</div><h2>Plan your<br><em>budget.</em></h2><p>Use the total built-up area across all floors and your own rate. Sample figures only. Land, approvals and optional interiors are excluded.</p></div><div><label>Built-up area (sq ft)<input type=number id=area min=1 value=1500></label><label>Assumed rate (₹ per sq ft)<input type=number id=rate min=1 value=2400></label>Estimated build cost<output id=total></output><a class=cta href="#contact">Use in enquiry ↘</a></div></div></section>
+<aside class="journal"><div class="tag">Construction details</div><h2>From brick to <em>home.</em></h2><div class="shots"><figure><img alt="Mortar and red brick masonry" src="images/img4.jpg"><figcaption>Brickwork</figcaption></figure><figure><img alt="Exposed concrete frame" src="images/img5.jpg"><figcaption>Structure</figcaption></figure><figure><img alt="Finished interior in warm light" src="images/img6.jpg"><figcaption>Finishes</figcaption></figure></div></aside><section class=dark id=contact><div class="grid split"><div><div class=tag>Project enquiry</div><h2>Tell us about<br><em>your plot.</em></h2><p id=note>Prepare a project brief to share by WhatsApp. Choose the recipient when WhatsApp opens.</p></div><form id=brief><label>Your name<input required maxlength=70 name=client autocomplete=name></label><label>Plot location<input required name=place placeholder="Locality in Chennai"></label><label>Project details<textarea name=description placeholder="Bedrooms, floors, preferred start date…" rows=3></textarea></label><p id=budget></p><button class=cta>Share via WhatsApp ↗</button></form></div></section>
+<footer><div class="finish"><div class="tag" id="workStep">Scroll to spread the mortar ↓</div>
+<svg viewBox="0 0 640 415" role="img" aria-label="A mason scoops mortar from a pan and spreads it over a brick wall">
+<defs><pattern id="course" width="114" height="64" patternUnits="userSpaceOnUse" y="192"><rect width="114" height="64" fill="#f4c397"/><g fill="#c34d2b"><rect width="110" height="28" rx="4"/><rect x="-57" y="32" width="110" height="28" rx="4"/><rect x="57" y="32" width="110" height="28" rx="4" fill="#da6337"/></g></pattern></defs>
+<circle cx="402" cy="193" r="178" fill="#ffb34a" opacity=".52"/>
+<ellipse cx="325" cy="386" rx="301" ry="14" fill="#ae5321" opacity=".18"/>
+<path d="M55 192H337V384H55Z" fill="url(#course)"/>
+<path d="M337 192L362 205V382L337 384Z" fill="#9a3923"/>
+<path id="spread" d="M331 186H178" fill="none" stroke="#797e79" stroke-width="12" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M485 253L532 310L540 362M462 252L458 311L442 362" fill="none" stroke="#183c44" stroke-width="44"/>
+<path d="M445 360L415 376H461M541 360L515 376H557" fill="none" stroke="#442d29" stroke-width="19"/>
+<g id="bodyMan">
+<path d="M501 171Q566 209 511 246" fill="none" stroke="#9d4828" stroke-width="26"/>
+<path d="M441 158Q467 133 504 158L519 260H433Z" fill="#12615e"/>
+<path d="M440 161L459 149L469 261H431ZM483 149L505 155L521 260H486Z" fill="#f47429"/>
+<path d="M441 212H462M490 212H510M439 229H464M490 229H513" stroke="#ffeb90" stroke-width="7"/>
+<path d="M435 259H517" stroke="#503729" stroke-width="13"/>
+<path d="M456 123V148Q474 168 486 147V113" fill="#9f4a29"/>
+<path d="M423 81L424 104L414 118L425 121Q429 157 464 139L488 111V75Z" fill="#c66a3c"/>
+<path d="M451 83L466 106Q483 95 480 114L489 120Q507 108 499 77Z" fill="#342722"/>
+<circle cx="474" cy="112" r="9" fill="#d57a49"/>
+<circle cx="435" cy="105" r="3.7" fill="#261f1a"/><path d="M429 97L442 96M427 124Q441 118 448 126" fill="none" stroke="#362620" stroke-width="5"/>
+<path d="M412 84Q410 32 459 32Q503 32 505 84Z" fill="#ffbb20"/>
+<path d="M449 37L446 71" stroke="#ffde61" stroke-width="12"/><path d="M399 84H505" stroke="#ee8915" stroke-width="13"/>
+</g>
+<path d="M285 350Q320 310 379 350" fill="#969891"/>
+<path id="arm" fill="none" stroke="#bf6135" stroke-width="24"/>
+<path id="sleeve" fill="none" stroke="#195652" stroke-width="35"/>
+<g id="tool"><path d="M-24 0L-36 15H-91L-70 23H-30Z" fill="#505a60"/><path d="M-91 15L-59 10L-35 15Z" fill="#b4c3c0"/>
+<path id="load" d="M-89 14Q-78 -7 -66 1Q-54 -7 -40 14Z" fill="#868b88"/>
+<path d="M-29 0H12" stroke="#543128" stroke-width="12"/><circle r="14" fill="#ec9943"/></g>
+<path d="M266 348H394Q382 392 330 387Q283 389 266 348" fill="#31605c"/><path d="M266 349H394" stroke="#183d42" stroke-width="9"/>
+</g></svg>
+<div id="stroke"></div><div class="row">Suman Construction · Chennai<a href="#home">Back to top ↑</a></div></div></footer>
+
+<script>
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],clamp=x=>Math.min(1,Math.max(0,x)),smooth=x=>clamp(x)**2*(3-2*clamp(x)),buttons=all('.rail button'),layers=all('i'),links=all('nav a'),reduce=matchMedia('(prefers-reduced-motion: reduce)'),mobile=matchMedia('(max-width:800px)')
+function lengthPx(){return $('#home').offsetHeight-$('.scene').offsetHeight}
+buttons.forEach((b,i)=>b.onclick=()=>scrollTo(0,lengthPx()*i*.314))
+function draw(){
+let p=clamp(scrollY/lengthPx()),x=p*3.2,t=smooth((p-.31)/.38)
+$('#art').style.left=mobile.matches?'50%':(69-39*t)+'%'
+$('#start').style.opacity=1-smooth((p-.29)/.14)
+$('#end').style.opacity=smooth((p-.57)/.14)
+$('#sun').style.opacity=smooth((p-.61)/.36)
+layers.slice(1).forEach((el,i)=>{let f=smooth((x-i-.09)/.83);if(reduce.matches)f=Math.round(f);el.style.setProperty('--a',(100-f*122)+'%');el.style.setProperty('--b',(122-f*122)+'%')})
+buttons.forEach((b,i)=>b.classList.toggle('on',i===Math.min(3,Math.round(x))))
+let active=links.filter(a=>$(a.hash).getBoundingClientRect().top<innerHeight*.46).pop()
+if(scrollY+innerHeight>=document.documentElement.scrollHeight-3)active=links.at(-1)
+links.forEach(a=>a.classList.toggle('active',a===active))}
+addEventListener('scroll',draw,{passive:true});addEventListener('resize',draw);draw()
+document.onclick=e=>$('#menu').setAttribute('aria-expanded',$('nav').classList.toggle('open',e.target===$('#menu')&&!$('nav').classList.contains('open')))
+function calculate(){let a=+$('#area').value,r=+$('#rate').value,ok=a>=1&&r>=1&&isFinite(a*r);$('#total').textContent=ok?'₹'+(a*r).toLocaleString('en-IN'):'Enter positive values';$('#budget').textContent=ok?a+' sq ft × ₹'+r+' = '+$('#total').textContent+' (illustrative)':''}
+$('#area').oninput=$('#rate').oninput=calculate;calculate()
+$('#brief').onsubmit=e=>{e.preventDefault();let f=new FormData(e.target);window.open('https://wa.me/?text='+encodeURIComponent(['Hello Suman Construction,','I’m '+f.get('client')+'. I’d like to build in '+f.get('place')+'.',f.get('description'),$('#budget').textContent].join('\n')),'_blank','noopener')}
+;(()=>{
+const data=[
+['Anna Nagar · Private home','The Jaali House','A terracotta screen filters afternoon sun and gives the upstairs bedrooms privacy on a narrow street.'],
+['East Coast Road · Villa','Courtyard Villa','Deep eaves shelter an open courtyard. Sliding doors bring the garden into the living room on cool evenings.'],
+['Independent home','The Verandah House','A shaded front step makes room for evening conversations on a small plot. A low gate keeps the garden open to the street.'],
+['Government housing','Housing Estate','Low-rise apartment blocks share planted paths. Repeated floor plans keep construction simple across the estate.'],
+['Real estate · Township','Garden Duplexes','A tree-lined lane connects two-storey homes. Each family has a private balcony and a sheltered entrance.'],
+['High-rise construction','The Tower','Concrete columns and floor slabs rise in stages. A tower crane lifts materials as crews prepare the next level.']]
+const section=$('#projects'),stage=$('.stage'),info=$('.info')
+let n=0,lock=0,last=0
+const tiles=data.map((d,i)=>{
+const tile=document.createElement('div')
+tile.innerHTML='<div class="photo"></div>'
+tile.style.setProperty('--pos',(i%2*100)+'% '+(i>=4?100:0)+'%')
+$('.deck').append(tile);return tile})
+const fields=[...info.children]
+data.forEach(row=>fields.forEach((field,k)=>{
+ const ghost=field.cloneNode(false)
+ ghost.textContent=row[k]
+ ghost.setAttribute('aria-hidden','true')
+ ghost.style.cssText='visibility:hidden;pointer-events:none;user-select:none'
+ info.append(ghost)
+}))
+function show(i,animate=true){
+n=(i+data.length)%data.length
+tiles.forEach((tile,j)=>{
+let delta=(j-n+data.length)%data.length
+tile.className='tile '+(delta===0?'current':delta===1?'next':delta>=4?'past':'')
+})
+const [type,title,desc]=data[n]
+$('.info small').textContent=type
+$('.info h2').textContent=title
+$('.info p').textContent=desc
+$('.turn span').textContent='0'+(n+1)+' / 06'
+$('#peek').setAttribute('aria-label','Next project, '+data[(n+1)%6][1])
+if(animate&&!reduce.matches)info.animate([{opacity:.35},{opacity:1}],{duration:200})
+}
+show(0,false)
+$('.turn button').onclick=()=>show(n-1)
+$('#peek').onclick=$('.turn button:last-child').onclick=()=>show(n+1)
+section.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();show(n+(e.key==='ArrowRight'?1:-1))}}
+let start
+stage.onpointerdown=e=>{start=[e.clientX,e.clientY];if(e.target!==$('#peek'))stage.setPointerCapture(e.pointerId)}
+stage.onpointercancel=()=>start=null
+stage.onpointerup=e=>{if(!start)return;let dx=e.clientX-start[0],dy=e.clientY-start[1];start=null;if(Math.abs(dx)>Math.max(35,Math.abs(dy)))show(n-Math.sign(dx))}
+section.addEventListener('wheel',e=>{
+if(e.ctrlKey||innerHeight<550)return
+let rect=section.getBoundingClientRect(),delta=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY
+if(!delta||Math.abs(rect.top)>innerHeight*.22||rect.height>innerHeight+5)return
+let now=performance.now(),gap=now-last;last=now
+if(now<lock){e.preventDefault();return}
+let i=n+Math.sign(delta)
+if(i<0||i>=data.length)return
+if(gap<115&&Math.abs(delta)<40){e.preventDefault();return}
+e.preventDefault();lock=now+740
+show(i)
+},{passive:false})
+})()
+;(()=>{
+const get=id=>document.getElementById(id),foot=document.querySelector('footer'),box=foot.firstElementChild
+function paint(p){
+ const ease=(a,b)=>{let t=Math.max(0,Math.min(1,(p-a)/(b-a)));return t*t*(3-2*t)}
+ const dip=ease(0,.22)-ease(.29,.55),lift=ease(.30,.56),drag=ease(.61,.94),end=ease(.94,1)
+ const angle=-43*dip,r=angle*Math.PI/180,x=393+6*dip-5*lift-126*drag+10*end,y=240+89*dip-75*lift-28*end
+ get('bodyMan').setAttribute('transform','rotate('+angle+' 475 254)')
+ const a=475-18*Math.cos(r)+80*Math.sin(r),b=254-18*Math.sin(r)-80*Math.cos(r),dx=x-a,dy=y-b,d=Math.hypot(dx,dy),h=Math.sqrt(Math.max(0,96*96-d*d/4))
+ const u=(a+x)/2+dy*h/d,v=(b+y)/2-dx*h/d
+ get('arm').setAttribute('d','M'+a+' '+b+' L'+u+' '+v+' L'+x+' '+y)
+ get('sleeve').setAttribute('d','M'+a+' '+b+' L'+(a+.55*(u-a))+' '+(b+.55*(v-b)))
+ get('tool').setAttribute('transform','translate('+x+' '+y+') rotate('+(-12+12*dip+12*lift+8*end)+')')
+ get('load').style.opacity=ease(.2,.29)-ease(.56,.65)
+ get('spread').setAttribute('stroke-dashoffset',1-.18*ease(.56,.63)-.82*drag)
+ get('spread').style.opacity=ease(.55,.58)
+ get('stroke').style.transform='scaleX('+p+')'
+ get('workStep').textContent=p<.29?'01 / Scoop the mortar':p<.56?'02 / Lift the trowel':'03 / Spread the mortar'
+}
+function draw(){const rect=foot.getBoundingClientRect();paint(reduce.matches?1:Math.min(1,Math.max(0,(innerHeight-box.offsetHeight-rect.top)/Math.max(1,rect.height-box.offsetHeight))))}
+const observer=new IntersectionObserver(([e])=>{if(e.isIntersecting){draw();window.addEventListener('scroll',draw,{passive:true})}else window.removeEventListener('scroll',draw)})
+observer.observe(foot);window.addEventListener('resize',draw);draw()
+})()
+</script></html>
